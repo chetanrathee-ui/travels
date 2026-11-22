@@ -101,7 +101,7 @@ footer a:hover,nav a:hover{color:#fff}
 .logo small,.hero .eyebrow{color:#F5F1E8}
 .logo small{opacity:.8}
 .tag{color:var(--bg)}
-.gr{margin-top:30px;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 20px}.gr h3{font-size:1.4rem;margin:0 0 6px}.gr p{color:var(--muted);margin:0 0 12px}.gst{font-size:2.6rem;letter-spacing:6px;line-height:1;margin-bottom:18px}.gst a{color:#e3a008;display:inline-block;transition:transform .15s}.gst a:hover{transform:scale(1.2)}
+.gr{margin-top:30px;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px 20px}.gr h3{font-size:1.4rem;margin:0 0 6px}.gr p{color:var(--muted);margin:0 0 12px}.gst{font-size:2.6rem;letter-spacing:6px;line-height:1;margin-bottom:18px}.gst a{color:var(--gold);display:inline-block;transition:transform .15s}.gst a:hover{transform:scale(1.2)}
 @media(min-width:901px){.fleet{grid-template-columns:repeat(4,1fr)}}@media(max-width:900px){.fleet{grid-template-columns:repeat(2,1fr);gap:12px}.car div{padding:10px 12px}.car b{font-size:1rem}}
 /* luxury motion */
 .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -150,17 +150,55 @@ footer a:hover,nav a:hover{color:#fff}
 .tbtn:hover{background:#ffffff1f;border-color:#fff}
 html.tt *,html.tt *::before,html.tt *::after{transition:background-color .6s ease,color .6s ease,border-color .6s ease!important}
 @media(max-width:720px){.bar>nav{order:5}}
+/* black and white emoji stickers */
+.bw,.ti{display:inline-block;filter:grayscale(1) contrast(1.1) drop-shadow(0 0 .6px #fff) drop-shadow(0 0 .6px #fff)}
+/* gold sticker icons */
+.sv{width:1.15em;height:1.15em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+.sv.st{fill:currentColor;stroke-width:1}
+.sk{display:inline-grid;place-items:center;width:1.8em;height:1.8em;border-radius:50%;background:linear-gradient(145deg,#f3d98a,#c99a2e);color:#1a1405;flex:none;box-shadow:inset 0 1px 1px #fff9,0 2px 6px #0003;vertical-align:middle}
+.sk .sv{width:58%;height:58%;vertical-align:baseline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn .sk{width:1.6em;height:1.6em}
+.tab{display:flex;align-items:center;justify-content:center;gap:10px}
+.tab .sk{width:2.1em;height:2.1em}
+.card .ic{background:linear-gradient(145deg,#f3d98a,#c99a2e);color:#1a1405;border-radius:50%;box-shadow:inset 0 1px 1px #fff9,0 4px 10px #0003}
+.card .ic .sv{width:52%;height:52%;stroke-width:1.9;vertical-align:baseline}
+.stars .st{color:#e0aa2e;width:1.05em;height:1.05em;margin-right:1px}
+.gst a{color:#e0aa2e}.gst .sv{width:1em;height:1em;vertical-align:-.12em}
+.ti{filter:none;display:inline-flex}.tbtn .sv{color:#e6bf6a}
+footer .cols a{display:flex;align-items:center;gap:10px}footer .cols a .sv:not(.sk .sv){color:#e6bf6a}
+/* reviews like the reference picture */
+.rvh{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 0 26px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#a87a1c}
+.rvh::before,.rvh::after{content:"";flex:1;max-width:170px;height:1px;background:#c99a2e}
+:root[data-theme="dark"] .rvh{color:#e6bf6a}
+.rvgrid{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.rcard{position:relative;display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 8px 22px #0000000f}
+.av{width:48px;height:48px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(145deg,#f3d98a,#c99a2e);color:#1a1405;font:700 1.15rem 'Playfair Display',Georgia,serif;box-shadow:inset 0 1px 1px #fff9,0 3px 8px #0003}
+.rcard .stars{display:flex;gap:1px;margin-bottom:5px}.rcard .stars .st{width:.95rem;height:.95rem;color:#e0aa2e}
+.rcard p{margin:0 0 6px;font-size:.88rem;line-height:1.45;font-style:normal;color:var(--text)}
+.rcard small{font-size:.82rem;color:var(--muted)}
+.rcard .tag{position:absolute;top:8px;right:10px;float:none;font-size:.55rem;padding:1px 6px}
+.gbox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:10px;box-shadow:0 8px 22px #0000000f}
+.gh{display:flex;align-items:center;gap:12px}.gg{width:40px;height:40px;flex:none}
+.gh b{display:block;font-size:.98rem}
+.gbox .gst{font-size:1.5rem;letter-spacing:0;margin:2px 0 0;display:flex;gap:2px}
+.gl{display:flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600}.gl .sv{color:#e0aa2e}
+@media(max-width:800px){.rvgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.rvgrid{grid-template-columns:1fr}}
+.gbox{grid-column:1/-1;justify-self:center;width:min(100%,440px);align-items:center;text-align:left}
 </style>
 <script>(function(){var m=null,t=null;try{m=localStorage.getItem('rtt-theme')}catch(e){}if(m==='light'||m==='dark'){t=m}else{try{var h=parseInt(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hour12:false,timeZone:'Asia/Kolkata'}).format(new Date()),10)%24;t=(h>=6&&h<18)?'light':'dark'}catch(e){}}if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol><symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3M9 18h5"/><circle cx="7" cy="18" r="2"/><circle cx="16" cy="18" r="2"/></symbol><symbol id="i-mtn" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol><symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="6"/><path d="M9 6l1.5-3h3L15 6l-3 3z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-temple" viewBox="0 0 24 24"><path d="M3 21h18M5 21V11M19 21V11M9 21v-5h6v5M12 3 3 9h18L12 3z"/></symbol><symbol id="i-hotel" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol></defs></svg>
+
 <header><div class="wrap bar">
 <a class="logo" href="#home" aria-label="Rathee Tour & Travel home"><span class="lg" role="img" aria-label="Rathee Tour & Travels logo"></span><span><b>Rathee</b><small>TOUR & TRAVEL</small></span></a>
 <nav>
 <a href="#home">Home</a><a href="#booking" data-tab="cab">Cab</a><a href="#booking" data-tab="bus">Bus</a><a href="#packages" data-tab="pkg">Holiday Packages</a><a href="#booking" data-tab="wed">Wedding</a><a href="#contact">Contact</a>
 </nav>
-<a class="btn" href="tel:+918818002021">📞 Call Now</a>
-<button class="tbtn" id="themeBtn" type="button"><span class="ti">🕒</span><span class="tl">Auto</span></button>
+<a class="btn" href="tel:+918818002021"><span class="sk"><svg class="sv"><use href="#i-phone"/></svg></span> Call Now</a>
+<button class="tbtn" id="themeBtn" type="button"><span class="ti"><svg class="sv"><use href="#i-clock"/></svg></span><span class="tl">Auto</span></button>
 </div></header>
 
 <div id="home" class="hero">
@@ -170,12 +208,12 @@ html.tt *,html.tt *::before,html.tt *::after{transition:background-color .6s eas
 <p class="eyebrow">Explore • Travel • Experience More</p>
 <h1>Your Journey, Our Responsibility.</h1>
 <p class="lead">Cabs, buses and holiday packages from Bhiwani, Haryana to every corner of India. Easy, comfortable and worth remembering.</p>
-<div class="cta"><a class="btn" href="#booking">Book Your Trip</a><a class="btn ghost" href="https://wa.me/918818002021?text=Hello%20Rathee%20Tour%20%26%20Travel">💬 WhatsApp</a></div>
+<div class="cta"><a class="btn" href="#booking">Book Your Trip</a><a class="btn ghost" href="https://wa.me/918818002021?text=Hello%20Rathee%20Tour%20%26%20Travel"><svg class="sv"><use href="#i-wa"/></svg> WhatsApp</a></div>
 </div></div>
 
 <section class="book" id="booking" style="padding:0"><div class="wrap"><div class="box">
 <div class="tabs">
-<button class="tab on" data-tab="cab">🚗 Cars</button><button class="tab" data-tab="bus">🚌 Buses</button><button class="tab" data-tab="pkg">🏔️ Holiday Packages</button><button class="tab" data-tab="wed">💍 Wedding</button>
+<button class="tab on" data-tab="cab"><span class="sk"><svg class="sv"><use href="#i-car"/></svg></span> Cars</button><button class="tab" data-tab="bus"><span class="sk"><svg class="sv"><use href="#i-bus"/></svg></span> Buses</button><button class="tab" data-tab="pkg"><span class="sk"><svg class="sv"><use href="#i-mtn"/></svg></span> Holiday Packages</button><button class="tab" data-tab="wed"><span class="sk"><svg class="sv"><use href="#i-ring"/></svg></span> Wedding</button>
 </div>
 <div class="panel on" id="p-cab" data-t="a car">
 <label>Pickup<input data-l="Pickup" placeholder="e.g. Bhiwani"></label>
@@ -233,11 +271,11 @@ html.tt *,html.tt *::before,html.tt *::after{transition:background-color .6s eas
 <section><div class="wrap">
 <div class="head"><h2>Premium Services</h2><p>Everything for your trip, handled by one team.</p></div>
 <div class="grid">
-<div class="card"><div class="ic">🚖</div><h3>Outstation Cab</h3><p>Comfortable cars for one-way and round trips across India.</p></div>
-<div class="card"><div class="ic">👨‍👩‍👧‍👦</div><h3>Group Tours</h3><p>Buses and planned itineraries for families, schools and offices.</p></div>
-<div class="card"><div class="ic">🛕</div><h3>Religious Tours</h3><p>Pilgrimage trips organised with care for you and your family.</p></div>
-<div class="card"><div class="ic">🏨</div><h3>Hotel Booking</h3><p>Hotel stays booked to suit your plan and budget.</p></div>
-<div class="card"><div class="ic">💍</div><h3>Wedding Cars & Buses</h3><p>Cars and buses for baraat, guests and family functions.</p></div>
+<div class="card"><div class="ic"><svg class="sv"><use href="#i-car"/></svg></div><h3>Outstation Cab</h3><p>Comfortable cars for one-way and round trips across India.</p></div>
+<div class="card"><div class="ic"><svg class="sv"><use href="#i-users"/></svg></div><h3>Group Tours</h3><p>Buses and planned itineraries for families, schools and offices.</p></div>
+<div class="card"><div class="ic"><svg class="sv"><use href="#i-temple"/></svg></div><h3>Religious Tours</h3><p>Pilgrimage trips organised with care for you and your family.</p></div>
+<div class="card"><div class="ic"><svg class="sv"><use href="#i-hotel"/></svg></div><h3>Hotel Booking</h3><p>Hotel stays booked to suit your plan and budget.</p></div>
+<div class="card"><div class="ic"><svg class="sv"><use href="#i-ring"/></svg></div><h3>Wedding Cars & Buses</h3><p>Cars and buses for baraat, guests and family functions.</p></div>
 </div></div></section>
 
 <section class="alt" id="about"><div class="wrap">
@@ -246,27 +284,26 @@ html.tt *,html.tt *::before,html.tt *::after{transition:background-color .6s eas
 <p>Rathee Tour & Travel is a travel company based in Bhiwani, Haryana. We make travel easy, comfortable and worth remembering.</p>
 <p>We want to be a travel service you can rely on, and we want customers who come back. As we grow, we plan to expand our travel network across Haryana and India.</p>
 <p class="who"><b>Sandeep Rathee</b><span>Owner, Rathee Tour & Travel</span></p>
-<div class="cta"><a class="btn" href="https://wa.me/918818002021?text=Hello%20Sandeep%20ji%2C%20I%20want%20to%20plan%20a%20trip">💬 Talk to us</a><a class="btn" style="background:var(--navy);color:#fff" href="tel:+918818002021">📞 Call</a></div>
+<div class="cta"><a class="btn" href="https://wa.me/918818002021?text=Hello%20Sandeep%20ji%2C%20I%20want%20to%20plan%20a%20trip"><svg class="sv"><use href="#i-chat"/></svg> Talk to us</a><a class="btn" style="background:var(--navy);color:#fff" href="tel:+918818002021"><svg class="sv"><use href="#i-phone"/></svg> Call</a></div>
 </div></div></div></section>
 
-<section><div class="wrap">
-<div class="head"><h2>What Our Travellers Say</h2><p>Real words from people who travelled with us.</p></div>
-<div class="grid rev">
-<div class="card"><span class="tag">SAMPLE</span><div class="stars">⭐⭐⭐⭐⭐</div><p>“Smooth trip from start to end. The driver was on time and polite.”</p><small><b>Customer name</b> · Nandini</small></div>
-<div class="card"><span class="tag">SAMPLE</span><div class="stars">⭐⭐⭐⭐⭐</div><p>“Our family tour was well planned and we did not face any problem.”</p><small><b>Customer name</b> · Jai Kumar</small></div>
-<div class="card"><span class="tag">SAMPLE</span><div class="stars">⭐⭐⭐⭐⭐</div><p>“Good service and fair rates. We will book with them again.”</p><small><b>Customer name</b> · Rahul</small></div>
+<section id="reviews"><div class="wrap">
+<div class="rvh"><span>Reviews</span></div>
+<div class="rvgrid">
+<div class="rcard"><div class="av">N</div><div class="rb"><div class="stars"><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg></div><p>“Smooth trip from start to end. The driver was on time and polite.”</p><small>- <b>Nandini</b></small></div></div>
+<div class="rcard"><div class="av">J</div><div class="rb"><div class="stars"><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg></div><p>“Our family tour was well planned and we did not face any problem.”</p><small>- <b>Jai Kumar</b></small></div></div>
+<div class="rcard"><div class="av">R</div><div class="rb"><div class="stars"><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg><svg class="sv st"><use href="#i-star"/></svg></div><p>“Good service and fair rates. We will book with them again.”</p><small>- <b>Rahul</b></small></div></div>
+<div class="gbox" id="google-review"><div class="gh"><svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><div><b>Google rating</b><div class="gst"><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="1 star"><svg class="sv st"><use href="#i-star"/></svg></a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="2 stars"><svg class="sv st"><use href="#i-star"/></svg></a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="3 stars"><svg class="sv st"><use href="#i-star"/></svg></a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="4 stars"><svg class="sv st"><use href="#i-star"/></svg></a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="5 stars"><svg class="sv st"><use href="#i-star"/></svg></a></div></div></div>
+<a class="gl" href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener"><svg class="sv st"><use href="#i-star"/></svg> Leave a 5-star review on Google</a></div>
 </div>
-<div class="gr" id="google-review"><h3>Travelled with us? Rate us on Google</h3><p>Your 5-star review helps other families trust us. Tap a star to start.</p>
-<div class="gst"><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="1 star">★</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="2 stars">★</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="3 stars">★</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="4 stars">★</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener" aria-label="5 stars">★</a></div>
-<a class="btn" href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener">⭐ Leave a 5-star review on Google</a></div>
 </div></section>
 
 <footer id="contact"><div class="wrap">
 <div class="cols">
 <div><div class="lg footlogo" role="img" aria-label="Rathee Tour & Travels logo"></div><h3>Rathee Tour & Travel</h3><p>Explore • Travel • Experience More</p><p>Your Journey, Our Responsibility.</p><p>Owner: Sandeep Rathee</p></div>
-<div><h3>Call Us</h3><a href="tel:+918818002021">📞 8818002021</a><a href="tel:+919466337368">📞 9466337368</a></div>
-<div><h3>WhatsApp</h3><a href="https://wa.me/918818002021?text=Hello%20Rathee%20Tour%20%26%20Travel">💬 Chat with us</a></div>
-<div><h3>Address</h3><p>Bhiwani, Haryana</p><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA">📍 View on Google Maps</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener">⭐ Review us on Google</a></div>
+<div><h3>Call Us</h3><a href="tel:+918818002021"><span class="sk"><svg class="sv"><use href="#i-phone"/></svg></span> 8818002021</a><a href="tel:+919466337368"><span class="sk"><svg class="sv"><use href="#i-phone"/></svg></span> 9466337368</a></div>
+<div><h3>WhatsApp</h3><a href="https://wa.me/918818002021?text=Hello%20Rathee%20Tour%20%26%20Travel"><svg class="sv"><use href="#i-wa"/></svg> Chat with us</a></div>
+<div><h3>Address</h3><p>Bhiwani, Haryana</p><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA"><svg class="sv"><use href="#i-pin"/></svg> View on Google Maps</a><a href="https://maps.app.goo.gl/fN2DHyJYZxfSbevYA" target="_blank" rel="noopener"><svg class="sv st"><use href="#i-star"/></svg> Review us on Google</a></div>
 </div>
 <div class="copy">©® Rathee Tour & Travel · Bhiwani, Haryana</div>
 <div class="copy">©®   Website Make By Chetan Rathee</div>
@@ -285,7 +322,7 @@ document.querySelectorAll('[data-tab]').forEach(e=>e.addEventListener('click',()
 <script>
 (function(){
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-var sel='.head,.card,.owner,.gr,.box,footer .cols>div';
+var sel='.head,.card,.rcard,.gbox,.owner,.gr,.box,footer .cols>div';
 if(!rm&&'IntersectionObserver' in window){
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.classList.remove('rv','in');t.style.transitionDelay=''},1600)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll(sel).forEach(function(el){el.classList.add('rv');var sib=Array.prototype.filter.call(el.parentNode.children,function(c){return c.matches(sel)});el.style.transitionDelay=Math.min(sib.indexOf(el),5)*90+'ms';io.observe(el)})}
@@ -315,11 +352,27 @@ function getM(){var v=null;try{v=localStorage.getItem(K)}catch(e){}return(v==='l
 function setM(v){try{if(v==='auto')localStorage.removeItem(K);else localStorage.setItem(K,v)}catch(e){}}
 function paint(fade){var m=getM(),t=(m==='auto')?auto():m;
 if(root.getAttribute('data-theme')!==t){if(fade){root.classList.add('tt');setTimeout(function(){root.classList.remove('tt')},800)}root.setAttribute('data-theme',t)}
-if(btn){btn.querySelector('.ti').textContent=m==='auto'?'🕒':(m==='light'?'☀️':'🌙');btn.querySelector('.tl').textContent=m==='auto'?'Auto':(m==='light'?'Light':'Dark');
+if(btn){btn.querySelector('.ti').innerHTML='<svg class="sv"><use href="#i-'+(m==='auto'?'clock':(m==='light'?'sun':'moon'))+'"/></svg>';btn.querySelector('.tl').textContent=m==='auto'?'Auto':(m==='light'?'Light':'Dark');
 btn.title=(m==='auto')?('Auto theme by India time, now '+t+'. Tap to change.'):('Theme: '+m+'. Tap to change.');btn.setAttribute('aria-label',btn.title)}}
 paint(false);
 if(btn)btn.addEventListener('click',function(){var m=getM();setM(m==='auto'?'light':(m==='light'?'dark':'auto'));paint(true)});
 setInterval(function(){if(getM()==='auto')paint(true)},60000);
+})();
+</script>
+<script>
+(function(){
+var re=/(?:[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u2B50])(?:\uFE0F|\u200D[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]\uFE0F?|[\u{1F3FB}-\u{1F3FF}])*/gu;
+var skip={SCRIPT:1,STYLE:1,TEXTAREA:1,OPTION:1,TITLE:1,NOSCRIPT:1};
+function walk(n){
+if(n.nodeType===3){var t=n.nodeValue;if(t.search(re)<0)return;re.lastIndex=0;
+var f=document.createDocumentFragment(),last=0,m;
+while((m=re.exec(t))){if(m.index>last)f.appendChild(document.createTextNode(t.slice(last,m.index)));
+var s=document.createElement('span');s.className='bw';s.setAttribute('aria-hidden','true');s.textContent=m[0];f.appendChild(s);last=m.index+m[0].length}
+if(last<t.length)f.appendChild(document.createTextNode(t.slice(last)));
+n.parentNode.replaceChild(f,n);return}
+if(n.nodeType===1){if(skip[n.tagName]||n.classList.contains('bw')||n.classList.contains('ti'))return;
+Array.prototype.slice.call(n.childNodes).forEach(walk)}}
+walk(document.body);
 })();
 </script>
 </body>
