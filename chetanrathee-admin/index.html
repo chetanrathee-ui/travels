@@ -165,8 +165,10 @@ async function loadTeam(){const el=$('#team');if(!el||role==='Staff')return;cons
  el.innerHTML='<b class="gold">Team</b><table><tr><th>User</th><th>Role</th></tr>'+(data||[]).map(r=>`<tr><td>${esc(r.username)}</td><td>${role==='Owner'&&r.id!==me?`<select data-id="${r.id}">${['pending','staff','manager','owner'].map(o=>`<option ${o===r.role?'selected':''}>${o}</option>`).join('')}</select>`:esc(r.role)}</td></tr>`).join('')+'</table><p class="k">New accounts start as “pending” with no access until the owner sets a role.</p>';
  el.querySelectorAll('select').forEach(x=>x.onchange=async()=>{const{error}=await SB.from('profiles').update({role:x.value}).eq('id',x.dataset.id);if(error)toast('Could not change role.')})}
 async function start(){const{data:{session}}=await SB.auth.getSession();if(!session)return loginUI();
- const{data:p}=await SB.from('profiles').select('username,role').eq('id',session.user.id).maybeSingle();
- if(!p||p.role==='pending'){await SB.auth.signOut();return loginUI('Your account is waiting for approval by the owner.')}
+ const{data:p,error:pe}=await SB.from('profiles').select('username,role').eq('id',session.user.id).maybeSingle();
+ if(pe){await SB.auth.signOut();return loginUI('Database setup problem: '+pe.message+' (run setup.sql in Supabase)')}
+ if(!p){await SB.auth.signOut();return loginUI('Your account has no role record yet. Ask the owner or run the fix in Supabase.')}
+ if(p.role==='pending'){await SB.auth.signOut();return loginUI('Your account ('+p.username+') is waiting for the owner to approve it.')}
  me=session.user.id;role={owner:'Owner',manager:'Manager',staff:'Staff'}[p.role];db=mkDb();
  user={id:async()=>me,profiles:async ids=>{const{data}=await SB.from('profiles').select('id,username').in('id',ids);const o={};(data||[]).forEach(r=>o[r.id]={name:r.username});return o}};
  dl={save:async({filename,data})=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:filename.endsWith('.pdf')?'application/pdf':'text/csv'}));a.download=filename;a.click()}};
